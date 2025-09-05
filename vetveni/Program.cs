@@ -68,7 +68,41 @@ do {
   
 } while (t2 == t3);
 
-Console.WriteLine(teams[t1]+":"+teams[t3]);
+Console.WriteLine(teams[t1] + ":" + teams[t3]);
+
+string score = "1:2";
+
+string[] parts = score.Split(':');
+string part1 = parts[0]; // "1"
+string part2 = parts[1]; // "2"¨
+
+int score1 = int.Parse(parts[0]);
+int score2 = int.Parse(parts[1]);
+
+int[] wins = new int[4];
+wins[0] = 0;//T1
+wins[1] = 0;//T2
+wins[2] = 0;//T3
+wins[3] = 0;//T4
+
+int team1 = 0;
+int team2 = 0;
+
+if (score1 != score2)
+{
+  if (score1 > score2)
+  {
+    wins[team1]++;
+
+  }
+  else
+  {
+    wins[team2]++;
+
+  }
+
+}
+
 
 
 
