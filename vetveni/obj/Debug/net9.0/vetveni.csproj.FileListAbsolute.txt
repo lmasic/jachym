@@ -1,0 +1,14 @@
+C:\Users\masic\Documents\douč jáchym\vetveni\bin\Debug\net9.0\vetveni.exe
+C:\Users\masic\Documents\douč jáchym\vetveni\bin\Debug\net9.0\vetveni.deps.json
+C:\Users\masic\Documents\douč jáchym\vetveni\bin\Debug\net9.0\vetveni.runtimeconfig.json
+C:\Users\masic\Documents\douč jáchym\vetveni\bin\Debug\net9.0\vetveni.dll
+C:\Users\masic\Documents\douč jáchym\vetveni\bin\Debug\net9.0\vetveni.pdb
+C:\Users\masic\Documents\douč jáchym\vetveni\obj\Debug\net9.0\vetveni.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\masic\Documents\douč jáchym\vetveni\obj\Debug\net9.0\vetveni.AssemblyInfoInputs.cache
+C:\Users\masic\Documents\douč jáchym\vetveni\obj\Debug\net9.0\vetveni.AssemblyInfo.cs
+C:\Users\masic\Documents\douč jáchym\vetveni\obj\Debug\net9.0\vetveni.csproj.CoreCompileInputs.cache
+C:\Users\masic\Documents\douč jáchym\vetveni\obj\Debug\net9.0\vetveni.dll
+C:\Users\masic\Documents\douč jáchym\vetveni\obj\Debug\net9.0\refint\vetveni.dll
+C:\Users\masic\Documents\douč jáchym\vetveni\obj\Debug\net9.0\vetveni.pdb
+C:\Users\masic\Documents\douč jáchym\vetveni\obj\Debug\net9.0\vetveni.genruntimeconfig.cache
+C:\Users\masic\Documents\douč jáchym\vetveni\obj\Debug\net9.0\ref\vetveni.dll
